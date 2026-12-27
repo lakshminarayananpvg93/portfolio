@@ -128,3 +128,90 @@ body{background:#0b1420;color:#f4f7fb}
 .rice-table td b{color:#f5c46a}
 @media(max-width:850px){.impact-grid{grid-template-columns:1fr 1fr}.metrics-heading{align-items:flex-start;flex-direction:column;gap:10px}}
 @media(max-width:560px){.metrics-dashboard{padding:55px 0 10px}.impact-grid{grid-template-columns:1fr 1fr;gap:9px}.impact-card{min-height:180px;padding:14px}.impact-card>strong{font-size:29px}.metrics-heading h2{font-size:32px}}
+\n
+/* Global light theme: clean editorial white with navy, teal and blue accents */
+:root{color-scheme:light}
+body{background:#f5f8fc;color:#14263a}
+.noise{opacity:.012}
+.nav{border-bottom-color:#dce5ee}
+.nav-links{color:#5e7083}
+.nav-links a:hover,.footer-line a:hover{color:#087f83}
+.brand-mark{background:linear-gradient(135deg,#0d9488,#7cb7f5);color:#fff}
+.nav-cta span,.eyebrow,.section-kicker,.project-type,.mini-label,.visual-tag,.timeline-date{color:#087f83}
+.pulse{background:#0d9488;box-shadow:0 0 12px #0d948855}
+.gradient-text{background:linear-gradient(100deg,#087f83 0%,#3979bd 58%,#bd8730 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero-lede,.about-copy p,.muted,.section-heading>p,.project-body p,.cap-grid p,.toolkit-content p,.contact-section p{color:#5e7083}
+.hero-meta{color:#708196}
+.secondary{border-color:#cbd7e3;color:#1d334a}
+.primary{background:linear-gradient(110deg,#0d9488,#7cb7f5);color:#fff}
+.hero-art .orbit{border-color:#d5e0ea}
+.orb-a{opacity:.35}.orb-b{opacity:.3}
+.glass-card{background:linear-gradient(145deg,#ffffffed,#edf4faed);border-color:#dce6ef;box-shadow:0 20px 55px #1d3b5317}
+.glass-card small{color:#687b8e}
+.card-icon{background:#0d94881a;color:#087f83}
+.progress{background:#dce6ef}.progress span{background:linear-gradient(90deg,#0d9488,#7cb7f5)}
+.signal{border-color:#dce5ee}.signal strong{color:#087f83}.signal span{color:#5e7083}
+.pill-list span,.project-tags span{border-color:#d4dfe9;color:#52677b}
+.work-section{background:#eaf1f7}
+.project-card{background:#fff;border-color:#dce5ee;box-shadow:0 8px 24px #1b3b5510}
+.project-card:hover{border-color:#0d948877;box-shadow:0 14px 30px #1b3b5518}
+.project-bkc .project-visual{background:radial-gradient(circle at 70% 25%,#7cb7f555,transparent 38%),linear-gradient(135deg,#d9edf0,#dce8f7)}
+.project-licensing .project-visual{background:radial-gradient(circle at 30% 25%,#f2cb7b66,transparent 40%),linear-gradient(135deg,#e7f0e9,#e2ebf7)}
+.project-fintech .project-visual{background:radial-gradient(circle at 80% 15%,#0d948833,transparent 40%),linear-gradient(135deg,#d8eee9,#dce8f7)}
+.visual-tag{color:#35566b}
+.visual-number{color:#1e40521c}
+.fin-card{background:#ffffffd9;border-color:#b8cbd8;box-shadow:0 12px 30px #1d3b5318}
+.fin-card span,.fin-card small{color:#587184}
+.steps i{background:#d6e1ea}.steps i.done{background:#0d9488}
+.social-window{box-shadow:0 14px 28px #1d3b5325}
+.social-foot{color:#52677b}
+.project-body>a{color:#087f83}
+.case-note{color:#718195}
+.timeline{border-left-color:#d1dce6}
+.timeline-dot{background:#0d9488;box-shadow:0 0 0 4px #0d94881c}
+.timeline-item p{color:#5e7083}
+.timeline-note{color:#a36d18}
+.capabilities{background:#eaf1f7}
+.cap-grid>div,.toolkit-content>div{border-color:#d3dfe9}
+.cap-grid b{color:#087f83}
+.contact-section{background:radial-gradient(ellipse at 80% 20%,#9ddbd555,transparent 36%),#eaf1f7}
+.footer-line{border-top-color:#d1dce6;color:#718195}
+.footer-line a{color:#52677b}
+.case-hero{background:radial-gradient(ellipse at 82% 20%,#a7d9dc66,transparent 38%),#eaf1f7}
+.case-hero p{color:#5e7083}
+.case-art{background:linear-gradient(145deg,#fff,#e2edf5);border-color:#d1dfe9;box-shadow:0 18px 45px #1d3b5312}
+.case-art .art-top{color:#087f83}.case-art small{color:#687b8e}
+.case-stats{border-bottom-color:#d6e0e9}
+.case-stat{border-left-color:#0d9488}
+.case-stat strong{color:#14263a}.case-stat span{color:#65798c}
+.case-block{border-bottom-color:#d9e2eb}
+.case-block p,.case-block li{color:#52677b}
+.case-label{color:#087f83}
+.case-callout{background:#eaf5f4;border-color:#0d948833}
+.metric-card,.flow-step{background:#fff;border-color:#d8e2eb;box-shadow:0 5px 16px #1b3b5509}
+.metric-card b{color:#a36d18}.metric-card p{color:#5e7083}
+.flow-step b{color:#087f83}.flow-step small{color:#718195}
+.case-disclaimer{color:#718195}
+.case-back{color:#087f83}
+.rice-table th{color:#087f83;background:#edf4f8}
+.rice-table th,.rice-table td{border-bottom-color:#d9e2eb}
+.rice-table td{color:#52677b}.rice-table td b{color:#a36d18}
+.site-footer{color:#718195}
+.site-footer a{color:#087f83}
+.financial-value{padding:75px 0 25px}
+.financial-heading{display:flex;justify-content:space-between;align-items:end;gap:35px;margin-bottom:22px}
+.financial-heading h2{font:600 clamp(30px,3.6vw,43px)/1.1 "Space Grotesk";letter-spacing:-1.5px;margin:8px 0 0}
+.financial-heading p{max-width:370px;color:#5e7083;font-size:12px;line-height:1.8}
+.financial-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.financial-card{padding:18px;border:1px solid #d9e3ec;border-radius:12px;background:linear-gradient(145deg,#fff,#f0f5f9);box-shadow:0 6px 18px #1b3b550a}
+.financial-symbol{display:grid;place-items:center;width:29px;height:29px;border-radius:9px;background:#0d94881a;color:#087f83;font-weight:700;margin-bottom:10px}
+.financial-card b{display:block;font:600 12px "Space Grotesk";color:#233c52;margin-bottom:6px}
+.financial-card strong{display:block;font:600 18px "Space Grotesk";color:#087f83;margin-bottom:7px}
+.financial-card p{font-size:10px;line-height:1.7;color:#64788b;margin:0}
+.financial-note{font-size:10px;line-height:1.7;color:#718195;margin-top:13px}
+.financial-case{background:linear-gradient(90deg,#f3f8fb,#fff);border:1px solid #dce5ed;border-radius:13px;padding:28px;margin:25px 0}
+.case-financial-grid{grid-template-columns:repeat(3,1fr);margin:18px 0}
+.case-financial-grid .financial-card{min-height:150px}
+@media(max-width:850px){.financial-heading{align-items:flex-start;flex-direction:column;gap:8px}.financial-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:760px){.case-financial-grid{grid-template-columns:1fr}}
+@media(max-width:560px){.financial-value{padding:52px 0 12px}.financial-grid{grid-template-columns:1fr 1fr}.financial-card{padding:13px}.financial-card strong{font-size:16px}.financial-heading h2{font-size:32px}.financial-case{padding:18px}}
