@@ -198,3 +198,28 @@ body{background:#f5f8fc;color:#14263a}
 .rice-table td{color:#52677b}.rice-table td b{color:#a36d18}
 .site-footer{color:#718195}
 .site-footer a{color:#087f83}
+
+
+/* High-contrast dark typography for the light portfolio theme */
+body{color:#142338}
+h1,h2,h3,h4,h5,h6,.project-body h3,.timeline-item h3,.cap-grid h3{color:#142338}
+p,li{color:#34465b}
+.hero-lede,.about-copy p,.muted,.section-heading>p,.project-body p,.cap-grid p,.toolkit-content p,.contact-section p{color:#34465b}
+.nav-links{color:#33475d}
+.nav-cta,.brand{color:#142338}
+.signal span,.case-stat span,.case-block p,.case-block li,.metric-card p,.flow-step small{color:#34465b}
+.timeline-item p{color:#34465b}
+.case-hero p{color:#34465b}
+.case-art small{color:#42566b}
+.project-body>a,.case-back,.site-footer a{color:#087f83}
+.case-disclaimer,.case-note,.metrics-footnote{color:#52677b}
+.rice-table td{color:#34465b}
+
+.project-jump{display:grid;grid-template-columns:1fr 1fr;gap:14px;padding-top:32px}
+.project-jump>a{display:grid;grid-template-columns:42px 1fr;column-gap:12px;align-items:center;padding:17px;border:1px solid #d6e1ea;border-radius:12px;background:#fff;box-shadow:0 6px 20px #1b3b5509}
+.project-jump>a>span{grid-row:span 2;width:36px;height:36px;border-radius:10px;display:grid;place-items:center;background:#0d948817;color:#087f83;font:600 13px "Space Grotesk"}
+.project-jump b{font:600 14px "Space Grotesk";color:#142338}
+.project-jump small{font-size:10px;color:#52677b}
+.project-divider{border-top:1px solid #d7e1e9;padding-top:28px;margin-top:45px;color:#087f83;font-size:10px;font-weight:700;letter-spacing:1.5px}
+.project-section-anchor{scroll-margin-top:22px}
+@media(max-width:560px){.project-jump{grid-template-columns:1fr}}
