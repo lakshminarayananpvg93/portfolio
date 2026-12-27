@@ -81,3 +81,13 @@ body{background:#0b1420;color:#f4f7fb}
 .case-disclaimer{color:#8f9eab;font-size:10px;line-height:1.7;margin-top:30px}
 .case-back{display:inline-flex;margin-top:30px;color:#72e2d0;font-size:12px;font-weight:700}
 @media(max-width:760px){.case-hero-inner{grid-template-columns:1fr;gap:25px}.case-stats{grid-template-columns:1fr 1fr}.case-block{grid-template-columns:1fr;gap:15px;padding:32px 0}.flow-row{grid-template-columns:1fr 1fr}.metric-grid{grid-template-columns:1fr}}
+
+/* Portfolio case-study artefact tables and semantic project cards */
+.project-bkc .project-visual{background:radial-gradient(circle at 70% 25%,#ed9dbe55,transparent 35%),linear-gradient(135deg,#33243c,#222b43)}
+.project-licensing .project-visual{background:radial-gradient(circle at 30% 25%,#f5a6c955,transparent 40%),linear-gradient(135deg,#29203b,#1d3140)}
+.table-wrap{width:100%;overflow-x:auto;margin:20px 0}
+.rice-table{width:100%;border-collapse:collapse;min-width:620px;font-size:12px}
+.rice-table th,.rice-table td{padding:12px 10px;border-bottom:1px solid #ffffff20;text-align:left;vertical-align:top}
+.rice-table th{font-size:10px;letter-spacing:.8px;text-transform:uppercase;color:#c5a8d9;background:#ffffff08}
+.rice-table td{color:#c8c5d1}
+.rice-table td b{color:#81d9d1;font:600 14px "Space Grotesk"}
