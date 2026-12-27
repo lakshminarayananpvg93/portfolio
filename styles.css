@@ -198,20 +198,3 @@ body{background:#f5f8fc;color:#14263a}
 .rice-table td{color:#52677b}.rice-table td b{color:#a36d18}
 .site-footer{color:#718195}
 .site-footer a{color:#087f83}
-.financial-value{padding:75px 0 25px}
-.financial-heading{display:flex;justify-content:space-between;align-items:end;gap:35px;margin-bottom:22px}
-.financial-heading h2{font:600 clamp(30px,3.6vw,43px)/1.1 "Space Grotesk";letter-spacing:-1.5px;margin:8px 0 0}
-.financial-heading p{max-width:370px;color:#5e7083;font-size:12px;line-height:1.8}
-.financial-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
-.financial-card{padding:18px;border:1px solid #d9e3ec;border-radius:12px;background:linear-gradient(145deg,#fff,#f0f5f9);box-shadow:0 6px 18px #1b3b550a}
-.financial-symbol{display:grid;place-items:center;width:29px;height:29px;border-radius:9px;background:#0d94881a;color:#087f83;font-weight:700;margin-bottom:10px}
-.financial-card b{display:block;font:600 12px "Space Grotesk";color:#233c52;margin-bottom:6px}
-.financial-card strong{display:block;font:600 18px "Space Grotesk";color:#087f83;margin-bottom:7px}
-.financial-card p{font-size:10px;line-height:1.7;color:#64788b;margin:0}
-.financial-note{font-size:10px;line-height:1.7;color:#718195;margin-top:13px}
-.financial-case{background:linear-gradient(90deg,#f3f8fb,#fff);border:1px solid #dce5ed;border-radius:13px;padding:28px;margin:25px 0}
-.case-financial-grid{grid-template-columns:repeat(3,1fr);margin:18px 0}
-.case-financial-grid .financial-card{min-height:150px}
-@media(max-width:850px){.financial-heading{align-items:flex-start;flex-direction:column;gap:8px}.financial-grid{grid-template-columns:1fr 1fr}}
-@media(max-width:760px){.case-financial-grid{grid-template-columns:1fr}}
-@media(max-width:560px){.financial-value{padding:52px 0 12px}.financial-grid{grid-template-columns:1fr 1fr}.financial-card{padding:13px}.financial-card strong{font-size:16px}.financial-heading h2{font-size:32px}.financial-case{padding:18px}}
